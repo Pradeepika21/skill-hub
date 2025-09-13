@@ -1,0 +1,11 @@
+<!--here automatically when we give submit the page will be refreshed. 
+       to prevent that we are using preventDefault()-->
+<input type="text">
+<button onclick="prevent(event)">Click</button>
+
+<script>
+    //when we use this function it stops the default submission in page
+    function prevent(event){
+        event.preventDefault()
+    }
+</script>

@@ -1,0 +1,160 @@
+*{
+    margin: 0px;
+    padding: 0;
+}
+
+body{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.navbar{
+    background-color: rgb(31, 103, 237);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar input:focus{
+    outline: none;
+}
+li,ul,h1{
+    display: inline-block;
+}
+ul{
+    margin-left: 35%;
+}
+li{
+    color: white;
+    cursor: pointer;
+}
+li:hover{
+    color: rgb(130, 218, 245);
+}
+.navbar input{
+    border-radius: 20px;
+    padding: 10px;
+    width: 200%;
+    border: none;
+    margin-left: 60%;
+}
+.container{
+    padding: 10px;
+}
+.course-container{
+    width: 25%;
+    background-color:rgb(43, 39, 39);
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+    display: inline-block;
+    vertical-align: top;
+}
+.course-container h2{
+    margin-bottom: 10px;
+    color: rgb(77, 214, 58);
+}
+.course-container button{
+    margin-top: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 15px;
+    border: none;
+    background-color: rgb(31, 103, 237);
+    cursor: pointer;
+}
+.add-btn{
+    border-radius: 80%;
+    background-color:rgb(31, 103, 237) ;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border: none;
+    margin-left: 90%;
+    font-size: 40px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    color: white;
+    cursor: pointer;
+    z-index: 2;
+}
+.popup-overlay{
+    background-color: black;
+    opacity: 0.7;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: none;
+}
+.popup-box{
+    background-color: rgb(31, 103, 237);
+    border-radius: 10px;
+    width: 30%;
+    padding: 30px;
+    position: absolute;
+    top: 28%;
+    left: 32%;
+    color: black;
+    margin: 5px;
+    display: none;
+    z-index: 4;
+}
+.popup-box input{
+    background: transparent;
+    border: none;
+    border-bottom: solid black;
+    width: 100%;
+    margin: 5px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.popup-box textarea{
+    background: transparent;
+    border: solid black;
+    width: 100%;
+    margin: 5px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.popup-box input::placeholder{
+    color: black;
+}
+.popup-box textarea::placeholder{
+    color: black;
+}
+.popup-box button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+.popup-box input:focus{
+    outline: none;
+}
+.popup-box textarea:focus{
+    outline: none;
+}
+.enrolled-courses{
+    color: black;
+    z-index: 3;
+    display: none;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 35%;
+    background-color: antiquewhite;
+    border-radius: 5px;
+    padding: 10px;
+}

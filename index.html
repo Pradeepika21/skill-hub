@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillHub</title>
+    <link rel="stylesheet" href="style.css">
+    <!--Adding Google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <h1 style="margin-left: 10px;">SkillHub</h1>
+        <form>
+           <input type="text" placeholder="Learn something new?">
+        </form>
+        <ul>
+            <li>Online courses |</li>
+            <li>Free courses |</li>
+            <li>Degrees |</li>
+            <li>Log In</li>
+        </ul>
+    </div>
+    <div class="container">
+        <div class="course-container">
+            <h2>Python for Everybody</h2>
+            <p>This Specialization builds on the success of the Python for Everybody course and will introduce fundamental programming concepts including data structures, networked application program interfaces, and databases, using the Python programming language.</p>
+            <button id="enrollfree">Enroll for free</button>
+            <button onclick="deletecourse(event)">Cancel</button>
+        </div>
+        <div class="course-container">
+            <h2>Deep Learning for Computer Vision Specialization</h2>
+            <p>This hands-on specialization dives in quickly, so you can start training models and gain practical deep learning skills. You don’t need to be an expert programmer or have prior deep learning experience to quickly gain valuable career skills for this rapidly growing area.</p>
+            <button id="enrollfree">Enroll for free</button>
+            <button onclick="deletecourse(event)">Cancel</button>
+        </div>
+    </div>
+    <div class="popup-overlay"></div>
+    <div class="enrolled-courses">
+        <h1>Course Enrolled Successfully!!</h1>
+    </div>
+    <div class="popup-box">
+        <h2 style="margin-left: 5px;">Add Course</h2>
+        <form>
+            <input type="text" placeholder="Course Name" id="course-name-input" required><br>
+            <textarea placeholder="Short Description" id="course-desc-input" required></textarea>
+            <button id="enroll-course" onclick="addCourse()">Add Course</button>
+            <button id="cancel-course">Cancel</button>
+        </form>
+    </div>
+    <button class="add-btn" id="popup-btn">+</button>
+    <script src="script.js"></script>
+</body>
+</html>
